@@ -516,8 +516,8 @@ Static validation checks repository structure, SQL template presence, Python syn
 
 **Jaya Chandra Kadiveti**
 
-LinkedIn: [jayachandrakadiveti](https://www.linkedin.com/in/jayachandrakadiveti/)
+LinkedIn: [Fayyaz Khan](https://www.linkedin.com/in/fayyazkhan054/)
 
-GitHub: [Jay61616](https://github.com/Jay61616)
+GitHub: [fayyazkhan08](https://github.com/fayyazkhan08)
 
-Website: [jay.unaux.com](https://jay.unaux.com/)
+Website: [fayyaz.khan.com](https://fayyazportfolio.vercel.app/)
