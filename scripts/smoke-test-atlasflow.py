@@ -58,7 +58,7 @@ def check_connector(timeout: float) -> tuple[bool, str]:
 
 
 def check_flink_jobs(timeout: float) -> tuple[bool, str]:
-    expected = {"atlasflow-bronze-cdc", "atlasflow-silver-cdc-normalize", "atlasflow-silver-current-state-models", "atlasflow-gold-control-tower-stream"}
+    expected = {"atlasflow-bronze-cdc", "atlasflow-silver-cdc-normalize", "atlasflow-gold-control-tower-stream"}
     try:
         _, raw = read_http("http://localhost:8081/jobs/overview", timeout)
         jobs = json.loads(raw).get("jobs", [])

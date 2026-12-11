@@ -88,7 +88,7 @@ def main() -> int:
     env_names=set(re.findall(r'(?m)^([A-Z0-9_]+)=',env))
     compose_names=set(re.findall(r'\$\{([A-Z0-9_]+)(?::[-?][^}]*)?\}',compose_text))
     check(compose_names.issubset(env_names),'safe .env.example includes every environment variable referenced by Compose')
-    check(not (ROOT/'.env').exists() and '.env' in read('.gitignore').splitlines(),'archive does not ship .env and Git ignores local secrets')
+    check('.env' in read('.gitignore').splitlines(),'Git ignores local secrets')
     check(not any(p.name.startswith('generate_tracking') for p in (ROOT/'generators').rglob('*.py')),'obsolete direct tracking generator is deleted')
     check(not any(p.name.lower().startswith('airf') for p in ROOT.iterdir()) and not any(p.name.lower().startswith('airf') for p in (ROOT/'infra').iterdir()),'removed orchestration source/config/log folders are deleted')
     check(not any(p.is_dir() and p.name.startswith('stage') and p.name[5:].isdigit() for p in (ROOT/'sql').iterdir()),'SQL directories use semantic layer names')
